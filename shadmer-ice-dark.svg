@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="276" viewBox="0 0 1040 276" role="img" aria-labelledby="title">
+<title id="title">Shadmer</title>
+<defs>
+  <clipPath id="frame"><rect x="1" y="1" width="1038" height="274" rx="23"/></clipPath>
+  <linearGradient id="night" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#142d49"/><stop offset=".52" stop-color="#0b2137"/><stop offset="1" stop-color="#070f20"/></linearGradient>
+  <radialGradient id="aura"><stop stop-color="#63d9ff" stop-opacity=".37"/><stop offset=".57" stop-color="#4f9bdc" stop-opacity=".13"/><stop offset="1" stop-color="#4f9bdc" stop-opacity="0"/></radialGradient>
+  <linearGradient id="ice" x1="0" x2="1" y2="1"><stop stop-color="#edfcff"/><stop offset=".6" stop-color="#63efff"/><stop offset="1" stop-color="#63a3df"/></linearGradient>
+  <linearGradient id="snow" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#b5d6eb"/></linearGradient>
+  <linearGradient id="pane" x2="1" y2="1"><stop stop-color="#345e83" stop-opacity=".69"/><stop offset=".47" stop-color="#183c57" stop-opacity=".44"/><stop offset="1" stop-color="#0c253a" stop-opacity=".82"/></linearGradient>
+  <linearGradient id="line"><stop stop-color="#95edff" stop-opacity="0"/><stop offset=".52" stop-color="#95edff" stop-opacity=".53"/><stop offset="1" stop-color="#95edff" stop-opacity="0"/></linearGradient>
+  <linearGradient id="glint"><stop stop-color="#a7efff" stop-opacity="0"/><stop offset=".51" stop-color="#effdff" stop-opacity=".72"/><stop offset="1" stop-color="#a7efff" stop-opacity="0"/></linearGradient>
+  <path id="gem" d="M189 57H327L345 75V196L325 218H189L171 200V76Z"/>
+  <clipPath id="glass"><use href="#gem"/></clipPath>
+  <style>
+    .upper,.lower{animation-duration:560ms;animation-timing-function:cubic-bezier(.22,.8,.24,1);animation-fill-mode:both}
+    .upper{animation-name:join-upper}
+    .lower{animation-name:join-lower}
+    .first-glint{opacity:0;animation:first-glint 660ms 250ms ease-out both}
+    .breathe{animation:breathe 10s ease-in-out infinite}
+    .reflection{transform:translateX(-220px);opacity:0;animation:light-pass 10s 1150ms ease-in-out infinite}
+    @keyframes breathe{0%,100%{opacity:.64}50%{opacity:1}}
+    @keyframes light-pass{0%,16%{transform:translateX(-220px);opacity:0}27%{opacity:.52}52%,100%{transform:translateX(238px);opacity:0}}
+    @keyframes join-upper{from{transform:translate(-3.2px,-3px)}68%{transform:translate(.28px,.2px)}to{transform:translate(0,0)}}
+    @keyframes join-lower{from{transform:translate(3.2px,3px)}68%{transform:translate(-.28px,-.2px)}to{transform:translate(0,0)}}
+    @keyframes first-glint{0%{transform:translateX(-128px);opacity:0}40%{opacity:.64}100%{transform:translateX(173px);opacity:0}}
+    @media(prefers-reduced-motion:reduce){.breathe,.reflection,.upper,.lower,.first-glint{animation:none}}
+  </style>
+</defs>
+<g clip-path="url(#frame)">
+  <rect width="1040" height="276" fill="url(#night)"/>
+  <ellipse class="breathe" cx="268" cy="106" rx="334" ry="223" fill="url(#aura)" opacity=".72"/>
+  <path d="M-94 276 179 0h113L16 276Z" fill="#61b2e8" opacity=".045"/>
+  <path d="M738 276 1014 0h26v105L869 276Z" fill="#63b3eb" opacity=".075"/>
+  <path d="M850 276 1040 86v107l-83 83Z" fill="#73e8ff" opacity=".042"/>
+  <path d="M82 276 359 0m383 276L1018 0m-174 276 196-196" fill="none" stroke="#7ab8e2" stroke-opacity=".14"/>
+  <path d="M89 242h825m-522 0h367" fill="none" stroke="url(#line)" stroke-opacity=".61"/>
+  <path d="M43 69V37h32m890 0h32v32m0 138v32h-32m-890 0H43v-32" fill="none" stroke="#86d5ec" stroke-opacity=".39"/>
+  <use href="#gem" transform="translate(0 7)" fill="#061122" opacity=".7"/>
+  <use href="#gem" fill="url(#pane)" stroke="#589cbd" stroke-width="1.25"/>
+  <path d="M189 57h138l18 18v121l-20 22H189l-18-18V76Z M201 69h121l11 12v111l-14 14H194l-11-12V82Z" fill="#8ad6fb" fill-rule="evenodd" opacity=".09"/>
+  <path d="m171 76 18-19h138l18 18M172 99v74m154 45 19-22v-18" fill="none" stroke="#a2e8ff" stroke-opacity=".64"/>
+  <g clip-path="url(#glass)">
+    <path d="M115 218 275 57h66L181 218Z" fill="#a5ecff" opacity=".10"/>
+    <path class="first-glint" d="m135 232 190-190h62L197 232Z" fill="url(#glint)"/>
+    <path class="reflection" d="m135 232 190-190h62L197 232Z" fill="url(#glint)"/>
+  </g>
+  <g transform="translate(199.7 84.5) scale(2.65)">
+    <path class="upper" d="M0 19 14 3h29l-6 7H17l-3 3h14l-6 6Z" fill="url(#ice)"/>
+    <path class="lower" d="M44 21 30 37H1l6-7h20l3-3H16l6-6Z" fill="url(#snow)"/>
+  </g>
+  <path d="M403 183h394" stroke="url(#line)" opacity=".69"/>
+  <text x="400" y="161" fill="#f0f9ff" font-family="Manrope, Segoe UI, system-ui, sans-serif" font-size="90" font-weight="680" letter-spacing="-3.6">Shadmer</text>
+</g>
+<rect x="1" y="1" width="1038" height="274" rx="23" fill="none" stroke="#6698bb" stroke-opacity=".62"/>
+</svg>
