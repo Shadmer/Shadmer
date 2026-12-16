@@ -1,1 +1,1 @@
-![Лаборатория Shadmer. Дмитрий, фронтенд-разработчик.](./header-dark.svg)
+![Shadmer](./header-dark.svg)
